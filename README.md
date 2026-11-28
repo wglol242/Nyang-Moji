@@ -1,78 +1,81 @@
-# 🐾 Nyang Moji
+# 🐾 Nyang-Moji
 
-> **가입 없이 무료로 고양이 짤방 · 움직이는 GIF · 200×200 스티커를 만드는 웹 서비스**
+> **고양이 짤방 사이트 · Cat Meme Website**
 
-[![Nyang Moji 바로가기](https://img.shields.io/badge/Nyang_Moji-바로가기-ff7a45?style=for-the-badge)](https://nyangmoji.com/ko)
-[![English](https://img.shields.io/badge/Language-English-2b231d?style=for-the-badge)](https://nyangmoji.com/en)
+[![Nyang-Moji (KR)](https://img.shields.io/badge/Nyang--Moji-한국어-ff7a45?style=for-the-badge)](https://nyangmoji.com/ko)
+[![Nyang-Moji (EN)](https://img.shields.io/badge/Nyang--Moji-English-2b231d?style=for-the-badge)](https://nyangmoji.com/en)
 
-👉 **서비스 주소**: [https://nyangmoji.com](https://nyangmoji.com)
-
----
-
-## ✨ 서비스 소개
-
-**Nyang Moji**는 별도의 회원가입이나 프로그램 설치 없이, 웹 브라우저에서 바로 나만의 고양이 짤방과 움직이는 GIF, 메신저·커뮤니티용 스티커를 만들 수 있는 무료 서비스입니다.
-
-PC와 모바일 어디서든 가볍게 접속해서 귀여운 고양이들을 구경하고, 원하는 문구와 필터를 입혀 바로 저장하거나 채팅방에 공유할 수 있습니다.
+[한국어](#-한국어) · [English](#-english)
 
 ---
 
-## 🎯 주요 기능
+## 🇰🇷 한국어
 
-### 🐾 4가지 고양이 모드
-- **사진**: 다양한 랜덤 고양이 사진 탐색
-- **GIF**: 움직이는 고양이 움짤 탐색 및 자막·필터 합성
-- **밈**: 웃기고 친숙한 고양이 밈 이미지 제공
-- **애니**: 귀여운 애니 그림체 고양이 일러스트 제공
+### ✨ 소개
+**Nyang-Moji**는 회원가입이나 설치 없이 무료로 이용할 수 있는 **고양이 짤방 사이트**입니다.  
+PC와 모바일 어디서든 귀여운 고양이 사진·움직이는 GIF·밈·애니 일러스트에 자막과 필터를 넣고, 200×200 스티커로 저장하거나 채팅방에 바로 공유할 수 있습니다.
 
-### 📷 내 고양이 사진 올리기
-- 최대 **5MB**의 내 고양이 사진(JPG, PNG, WEBP)을 올려 나만의 짤방을 만들 수 있습니다.
-- 고양이 사진 전용으로 운영되며, 올린 사진은 확인 용도로만 잠시 사용되고 별도로 저장되지 않습니다.
+👉 **사이트 바로가기**: [https://nyangmoji.com/ko](https://nyangmoji.com/ko)
 
-### 🎨 실시간 자막 · 색상 · 6가지 필터
-- 위쪽·아래쪽 자막을 입력하고 글자 안쪽 색상과 테두리 색상을 자유롭게 고를 수 있습니다.
-- **없음 / 흑백 / 색반전 / 블러 / 레트로 / 흑백 레트로** 6가지 필터를 실시간 미리보기로 적용할 수 있습니다.
+### 🎯 주요 기능
+- 🐾 **4가지 고양이 모드**: 사진 · GIF · 밈 · 애니 고양이를 버튼 한 번으로 구경할 수 있습니다.
+- 📷 **내 고양이 사진 올리기**: 최대 5MB의 내 고양이 사진으로 나만의 짤방을 만들 수 있습니다.
+- 🎨 **자막 · 필터 꾸미기**: 위/아래 자막, 글자 안/밖 색상 커스텀, 6가지 필터를 실시간으로 적용할 수 있습니다.
+- ✨ **스티커 (200×200) 규격**: 정사각형 1:1 미리보기와 함께 200×200 PNG 및 2MB 이하 움직이는 GIF로 저장할 수 있습니다.
+- 🔗 **저장 & 바로 공유**: 이미지/GIF 다운로드, 클립보드 복사, 디스코드 움직이는 GIF 링크 복사를 지원합니다.
 
-### ✨ 스티커 (200×200) 규격 지원
-- **기본** 규격과 **스티커 (200×200)** 규격을 버튼 하나로 전환할 수 있습니다.
-- 중앙 1:1 정사각형 크롭을 미리 확인하면서 **200×200px PNG**와 **2MB 이하 움직이는 GIF**로 깔끔하게 저장할 수 있어 메신저·커뮤니티 스티커나 프로필 아이콘으로 바로 쓰기 좋습니다.
-
-### 🔗 간편한 저장 및 공유
-- **이미지 다운로드 / GIF 다운로드**로 기기에 바로 저장할 수 있습니다.
-- 사진·밈·애니는 **클립보드 복사**, 움직이는 GIF는 **링크 복사**로 디스코드 등 채팅창에 붙여넣어 바로 공유할 수 있습니다.
-
-### 🌐 한국어 · 영어 지원
-- 한국어([nyangmoji.com/ko](https://nyangmoji.com/ko))와 영어([nyangmoji.com/en](https://nyangmoji.com/en))를 모두 지원합니다.
-
----
-
-## 📝 사용 방법
-
+### 📝 사용 방법
 1. 상단에서 **사진 / GIF / 밈 / 애니** 중 원하는 모드를 고르거나 내 고양이 사진을 올립니다.
-2. 위쪽·아래쪽 자막을 입력하고 글자 안쪽·바깥쪽 색상을 맞춥니다.
+2. 위쪽·아래쪽 자막과 글자 색상을 입력합니다.
 3. 원하는 **필터**와 **규격**(`기본` 또는 `스티커 200×200`)을 선택합니다.
 4. **다운로드**하거나 **클립보드 복사 / 링크 복사**로 바로 공유합니다.
 
----
-
-## ❓ 자주 묻는 질문
-
-**Q. 무료로 이용할 수 있나요?**  
-네, 회원가입 없이 모든 짤방·GIF·스티커 기능을 무료로 이용하실 수 있습니다.
-
-**Q. 올린 고양이 사진은 저장되나요?**  
-아니요. 고양이 사진인지 확인하는 용도로만 잠시 사용되며, 별도로 저장되지 않습니다.
-
-**Q. 스티커 (200×200) 규격은 어디에 쓰나요?**  
-정사각형 200×200 크기와 2MB 이하 용량으로 자동 맞춰 드려 메신저·커뮤니티 스티커로 바로 쓰실 수 있습니다.
-
-**Q. 디스코드에 움직이는 자막 GIF는 어떻게 올리나요?**  
-GIF 탭에서 자막이나 필터를 적용한 뒤 링크를 복사해 디스코드에 붙여넣으시면 바로 재생됩니다.
+### ❓ 자주 묻는 질문
+- **무료로 이용할 수 있나요?**  
+  네, 회원가입 없이 모든 짤방·GIF·스티커 기능을 무료로 이용하실 수 있습니다.
+- **올린 고양이 사진은 저장되나요?**  
+  고양이 사진인지 확인하는 용도로만 잠시 사용되며, 별도로 저장되지 않습니다.
+- **스티커 (200×200) 규격은 어디에 쓰나요?**  
+  정사각형 200×200 크기와 2MB 이하 용량으로 자동 맞춰 드려 메신저·커뮤니티 스티커로 바로 쓰실 수 있습니다.
+- **디스코드에 움직이는 자막 GIF는 어떻게 올리나요?**  
+  GIF 탭에서 자막이나 필터를 적용한 뒤 링크를 복사해 디스코드에 붙여넣으시면 바로 재생됩니다.
 
 ---
 
-## 📬 링크 및 문의
+## 🇺🇸 English
 
-- **웹사이트**: [https://nyangmoji.com](https://nyangmoji.com)
-- **서비스 소개**: [https://nyangmoji.com/about](https://nyangmoji.com/about)
-- **문의 및 오류 제보**: wglol242@gmail.com
+### ✨ About
+**Nyang-Moji** is a free **Cat Meme Website** you can use right in your browser with no sign-up or download required.  
+Browse cute cat photos, animated GIFs, classic memes, and anime-style cats—or upload your own pet photo—then customize captions, filters, and 200×200 stickers in seconds.
+
+👉 **Visit Site**: [https://nyangmoji.com/en](https://nyangmoji.com/en)
+
+### 🎯 Features
+- 🐾 **4 Cat Modes**: Switch between Photo, GIF, Meme, and Anime cats in a single tap.
+- 📷 **Upload Your Cat**: Turn your own cat photos (up to 5MB, JPG/PNG/WEBP) into custom memes.
+- 🎨 **Captions & 6 Filters**: Customize top/bottom text colors and preview 6 real-time visual filters.
+- ✨ **Sticker (200×200) Mode**: Preview a 1:1 square crop and export 200×200 PNGs or animated GIFs under 2MB.
+- 🔗 **Easy Save & Share**: Download PNG/GIF, copy directly to clipboard, or copy a shareable GIF link for Discord.
+
+### 📝 How to Use
+1. Choose **Photo / GIF / Meme / Anime** at the top, or upload your own cat photo.
+2. Type top and bottom captions and pick your fill and outline colors.
+3. Select a **filter** and **size** (`Default` or `Sticker 200×200`).
+4. **Download** or share immediately with **Copy to Clipboard / Copy Link**.
+
+### ❓ FAQ
+- **Is Nyang-Moji free?**  
+  Yes! All meme, GIF, and sticker features are completely free with no account required.
+- **Are uploaded photos saved?**  
+  No. Uploads are only checked briefly to confirm it is a cat photo and are not stored afterward.
+- **What is Sticker (200×200) for?**  
+  It crops to a clean 200×200 square and keeps animated GIFs under 2MB for chat stickers and avatars.
+- **How do I share captioned GIFs on Discord?**  
+  Add captions or filters in GIF mode, tap **Copy Link**, and paste the URL straight into Discord.
+
+---
+
+## 📬 Contact
+
+- **Website**: [https://nyangmoji.com](https://nyangmoji.com)
+- **Email**: wglol242@gmail.com
